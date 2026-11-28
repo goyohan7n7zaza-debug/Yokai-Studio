@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#b91c1c">
+  <title>Yokai Studio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fffafa;
+      color: #292020;
+    }
+
+    header {
+      background: #b91c1c;
+      color: white;
+      padding: 22px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    header p {
+      margin-bottom: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 14px;
+      background: white;
+      border-bottom: 1px solid #eee;
+    }
+
+    nav a {
+      color: #a71919;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px;
+    }
+
+    main {
+      max-width: 850px;
+      margin: auto;
+      padding: 22px;
+    }
+
+    .welcome {
+      background: #fff0f0;
+      border: 1px solid #f3cccc;
+      border-radius: 16px;
+      padding: 25px;
+      text-align: center;
+    }
+
+    .welcome h2 {
+      color: #b91c1c;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+      margin-top: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 14px;
+      border: 1px solid #eee;
+      box-shadow: 0 3px 12px #00000008;
+    }
+
+    .card h3 {
+      color: #b91c1c;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Yokai Studio</h1>
+    <p>Aprende, crea y descubre tu potencial.</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#ia">Yokai IA</a>
+    <a href="#clubes">Clubes</a>
+    <a href="#biblioteca">Biblioteca</a>
+  </nav>
+
+  <main>
+    <section class="welcome" id="inicio">
+      <h2>¡Bienvenido a Yokai Studio!</h2>
+      <p>Un espacio educativo creado para aprender,
+      desarrollar habilidades y compartir conocimientos.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card" id="ia">
+        <h3>🤖 Yokai IA</h3>
+        <p>Tu futuro asistente académico.</p>
+      </article>
+
+      <article class="card" id="clubes">
+        <h3>🏫 Clubes académicos</h3>
+        <p>Descubre espacios para desarrollar tus talentos.</p>
+      </article>
+
+      <article class="card" id="biblioteca">
+        <h3>📚 Biblioteca</h3>
+        <p>Un espacio para consultar materiales educativos.</p>
+      </article>
+
+      <article class="card">
+        <h3>📝 Actividades</h3>
+        <p>Próximamente podrás consultar tus actividades.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Yokai Studio · Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
