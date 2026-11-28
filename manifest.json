@@ -1,0 +1,10 @@
+{
+  "name": "Yokai Studio",
+  "short_name": "Yokai",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f7f7",
+  "theme_color": "#e97979",
+  "description": "Academia creativa de edición",
+  "icons": []
+}
