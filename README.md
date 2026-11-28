@@ -1,29 +1,7 @@
-# Yokai Studio — primera versión visual
+# Yokai Studio — prototipo de acceso
 
-Esta carpeta contiene una **maqueta navegable / prototipo frontend** de Yokai Studio.
+Incluye la interfaz de inicio de sesión, registro y recuperación basada en las decisiones del proyecto: registro abierto, usuario y contraseña solamente, sin correo ni datos personales; código personal de recuperación y solicitud de restablecimiento al administrador si se pierde.
 
-## Cómo probar
-1. Descomprime el ZIP.
-2. Abre `index.html` en un navegador para revisar la interfaz.
-3. Para probar la instalación PWA y el caché sin conexión, publica los archivos en GitHub Pages (requiere HTTPS).
+**No es autenticación real todavía.** No guarda contraseñas, no crea cuentas ni verifica sesiones. Para habilitarlo se necesita un backend seguro, base de datos, almacenamiento de contraseñas con hash, protección contra intentos repetidos y permisos de administrador. Nunca publiques claves privadas ni contraseñas en GitHub o JavaScript del navegador.
 
-## Importante: qué funciona y qué no
-- La navegación entre secciones funciona.
-- El cambio de tema claro/oscuro funciona.
-- El nombre mostrado se puede cambiar en este navegador.
-- La interfaz es adaptable a móvil y escritorio.
-- Hay un service worker básico para guardar la estructura visual.
-
-**Todavía no hay autenticación real, registro de estudiantes, contraseñas, base de datos, almacenamiento de entregas, calificaciones persistentes, panel administrativo protegido, certificados PDF ni conexión con un modelo de IA.** Los datos numéricos y las secciones señaladas como demostración son ejemplos visuales, no datos reales.
-
-## Próximas integraciones necesarias
-1. Backend seguro y base de datos.
-2. Autenticación con nombre de usuario y contraseña, códigos de recuperación y recuperación por administrador.
-3. Roles y permisos para la cuenta administradora.
-4. Almacenamiento privado para fotos opcionales, entregas y materiales.
-5. Integración de IA mediante un backend; nunca guardar claves API en el JavaScript público.
-6. Validación de archivos, límites de tamaño, moderación y protección de datos.
-7. Generación y verificación de certificados.
-
-## Kiro
-La imagen original de Kiro no está incluida porque el archivo disponible en esta conversación era una captura de la comunidad de WhatsApp, no la imagen de la mascota. El marcador temporal se sustituirá por el archivo original sin modificar su apariencia cuando se proporcione.
+Sube estos archivos a la raíz del repositorio y reemplaza `index.html`, `styles.css` y `manifest.json` anteriores. Añade `auth.js`.

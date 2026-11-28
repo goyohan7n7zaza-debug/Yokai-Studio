@@ -1,56 +1,8 @@
 <!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e97979">
-  <meta name="description" content="Yokai Studio: academia creativa de edición.">
-  <title>Yokai Studio</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div id="app">
-    <aside class="sidebar" id="sidebar">
-      <div class="brand">
-        <div class="brand-mark">Y</div>
-        <div><strong>Yokai Studio</strong><small>Academia creativa</small></div>
-      </div>
-      <div class="side-label">MENÚ PRINCIPAL</div>
-      <nav id="nav">
-        <button class="nav-item active" data-page="home"><span>⌂</span> Inicio</button>
-        <button class="nav-item" data-page="courses"><span>▣</span> Cursos</button>
-        <button class="nav-item" data-page="library"><span>▤</span> Biblioteca</button>
-        <button class="nav-item" data-page="clubs"><span>♧</span> Clubes</button>
-        <button class="nav-item" data-page="activities"><span>✓</span> Actividades</button>
-        <button class="nav-item" data-page="yokai"><span>✧</span> Yokai IA</button>
-        <button class="nav-item" data-page="progress"><span>☆</span> Mi progreso</button>
-        <button class="nav-item" data-page="calendar"><span>▦</span> Calendario</button>
-      </nav>
-      <div class="sidebar-bottom">
-        <button class="nav-item" data-page="profile"><span>◉</span> Mi perfil</button>
-        <button class="nav-item" data-page="settings"><span>⚙</span> Configuración</button>
-        <button class="nav-item" data-page="admin"><span>▦</span> Administración <em>Demo</em></button>
-        <div class="sidebar-note">Aprende · Crea · Comparte</div>
-      </div>
-    </aside>
-
-    <main class="main">
-      <header class="topbar">
-        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Abrir menú">☰</button>
-        <div class="crumb">Yokai Studio <span>/</span> <b id="crumb">Inicio</b></div>
-        <div class="top-actions">
-          <button class="icon-btn" id="themeBtn" title="Cambiar tema">☾</button>
-          <button class="icon-btn notification" id="noticeBtn" title="Avisos">♧<i></i></button>
-          <button class="user-chip" data-page="profile"><span class="avatar">Y</span><span id="topUser">Estudiante</span></button>
-        </div>
-      </header>
-
-      <section class="content" id="content"></section>
-      <footer>Yokai Studio <span>•</span> Un espacio para aprender y crear</footer>
-    </main>
-  </div>
-  <div class="toast" id="toast" role="status"></div>
-  <script src="app.js"></script>
-</body>
-</html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#e97979"><title>Yokai Studio</title><link rel="stylesheet" href="styles.css"><link rel="manifest" href="manifest.json"></head>
+<body><main class="shell">
+<header class="brand"><div class="logo">Y</div><div><b>Yokai Studio</b><small>Academia creativa</small></div></header>
+<section class="panel"><div class="mascot">🐾</div><p class="eyebrow">TU ESPACIO CREATIVO</p><h1 id="heading">¡Qué gusto tenerte aquí!</h1><p class="muted" id="subheading">Inicia sesión para entrar a Yokai Studio.</p>
+<div class="tabs"><button id="loginTab" class="active">Iniciar sesión</button><button id="registerTab">Crear cuenta</button></div>
+<form id="form"><label>Nombre de usuario<input id="username" minlength="3" maxlength="24" autocomplete="username" required placeholder="Tu nombre de usuario"></label><label>Contraseña<input id="password" type="password" minlength="8" autocomplete="current-password" required placeholder="Mínimo 8 caracteres"></label><label id="confirmWrap" class="hidden">Confirmar contraseña<input id="confirm" type="password" minlength="8" autocomplete="new-password"></label><button class="primary" id="submit" type="submit">Entrar</button></form>
+<button class="link" id="recovery">¿Olvidaste tu contraseña?</button><p class="note">No necesitas correo ni datos personales. Al crear tu cuenta recibirás un código personal de recuperación. Guárdalo en un lugar seguro.</p><p id="status" class="status" aria-live="polite"></p></section><footer>Yokai Studio · Aprende · Crea · Crece</footer></main><script src="auth.js"></script></body></html>
